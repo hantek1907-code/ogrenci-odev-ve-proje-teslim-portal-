@@ -1,0 +1,4 @@
+/storage/portal.sqlite
+/storage/uploads/*
+!/storage/uploads/.gitkeep
+!.gitkeep
