@@ -5,7 +5,7 @@ Bu proje, Dicle Üniversitesi Ergani MYO öğrencilerinin derslere katılabildi�
 > Bu proje Dicle Üniversitesi Ergani MYO 2026-2027 Güz Dönemi İnternet Programcılığı 2 dersi kapsamında gerçekleştirilmiştir.
 
 ## İçindekiler
-
+0. Site : http://127.0.0.1:8000/index.php
 1. [Özellikler](#özellikler)
 2. [Teknoloji ve veritabanı](#teknoloji-ve-veritabanı)
 3. [Kurulum](#kurulum)
